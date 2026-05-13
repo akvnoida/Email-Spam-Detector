@@ -1,0 +1,17 @@
+label,text,Label,Text
+spam,"Congratulations! You won a free iPhone. Click now.""",,
+ham,"Hello Aditya, how are you?",,
+spam,Claim your lottery prize immediately.,,
+ham,"""Let's meet tomorrow for lunch.""",,
+spam,"""You have won 50000 rs cash reward.""",,
+ham,"""Please send me the assignment.""",,
+spam,"""Limited time offer! Buy now!""",,
+ham,"""Your class starts at 10 AM.""",,
+spam,"""Urgent! Verify your bank account now.""",,
+ham,"""Happy Birthday! Have a great day.""",,
+spam,"""Earn money quickly from home.""",,
+ham,"""Can we meet in class tomorrow?""",,
+spam,"""You are selected for a free gift card.""",,
+ham,"""Project submission is tomorrow.""",,
+spam,"""Win cash prize instantly.""",,
+,,ham,tommorow is your meeting
